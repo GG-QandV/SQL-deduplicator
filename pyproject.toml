@@ -91,7 +91,7 @@ testing = [
 typechecking = ["mypy>=2.1.0"]
 # we will migrate to ty, but won't happen all at once, so run in parallel
 typechecking-dev = [
-    "ty>=0.0.21",
+    "ty>=0.0.58",
 ]
 
 [tool.uv]

@@ -2877,7 +2877,7 @@ testing-core = [
     { name = "sqlalchemy", specifier = ">=2.0.0" },
 ]
 typechecking = [{ name = "mypy", specifier = ">=2.1.0" }]
-typechecking-dev = [{ name = "ty", specifier = ">=0.0.21" }]
+typechecking-dev = [{ name = "ty", specifier = ">=0.0.58" }]
 
 [[package]]
 name = "splink-demos"
