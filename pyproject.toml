@@ -27,7 +27,7 @@ spark = ["pyspark>=3.5.0"]
 # sqlite doesn't _require_ this functionality, but it's used if we want to use fuzzy levels
 sqlite = ["rapidfuzz>=3.10.0"]
 postgres = ["sqlalchemy>=2.0.0", "psycopg2-binary>=2.9.12"]
-pyarrow = ["pyarrow>=15.0.0"]
+pyarrow = ["pyarrow>=25.0.0"]
 # TODO: pandas optional
 
 [project.urls]
