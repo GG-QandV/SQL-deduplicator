@@ -55,4 +55,4 @@ jobs:
       - name: Run tests
         if: steps.changed.outputs.changed == 'true'
         id: run_tests
-        run: uv run python -m pytest -m "duckdb" tests/
+        run: uv run python -m pytest -m "duckdb and not needs_pandas" tests/
