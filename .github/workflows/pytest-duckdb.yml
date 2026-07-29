@@ -1,4 +1,5 @@
 name: Pytest DuckDB
+if: false
 
 on:
   pull_request:

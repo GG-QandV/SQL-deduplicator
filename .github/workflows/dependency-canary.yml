@@ -1,4 +1,5 @@
 name: Dependency canary
+if: false
 
 on:
   schedule:

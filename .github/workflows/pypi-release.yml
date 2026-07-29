@@ -1,4 +1,5 @@
 name: Release Package to PyPI
+if: false
 
 on:
   push:

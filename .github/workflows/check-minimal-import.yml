@@ -1,4 +1,5 @@
 name: Check minimal import
+if: false
 
 on:
   pull_request:

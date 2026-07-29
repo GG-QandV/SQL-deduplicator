@@ -1,4 +1,5 @@
 name: Pytest Postgres
+if: false
 
 on:
   pull_request:

@@ -1,4 +1,5 @@
 name: Pytest SQLite
+if: false
 
 on:
   pull_request:

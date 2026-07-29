@@ -1,4 +1,5 @@
 name: Documentation
+if: false
 
 on:
   push:

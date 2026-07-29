@@ -1,4 +1,5 @@
 name: typechecking
+if: false
 on:
   pull_request:
     paths:

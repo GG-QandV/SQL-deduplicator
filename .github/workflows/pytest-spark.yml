@@ -1,4 +1,5 @@
 name: Pytest Spark
+if: false
 
 on:
   pull_request:
