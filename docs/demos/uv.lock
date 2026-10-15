@@ -2820,7 +2820,7 @@ dev = [
     { name = "mypy", specifier = ">=2.1.0" },
     { name = "networkx", specifier = ">=2.5.1" },
     { name = "psycopg2-binary", specifier = ">=2.9.12" },
-    { name = "pyarrow", specifier = ">=25.0.0" },
+    { name = "pyarrow", specifier = ">=15.0.0" },
     { name = "pytest", specifier = ">=7.3" },
     { name = "pytest-cov", specifier = ">=5.0.0" },
     { name = "pytest-xdist", specifier = ">=3.0.0" },
@@ -2840,7 +2840,7 @@ docs = [
     { name = "mkdocstrings-python", marker = "python_full_version >= '3.13'", specifier = ">=1.11.1" },
     { name = "mknotebooks", marker = "python_full_version >= '3.13'", specifier = ">=0.8.0" },
     { name = "nbconvert", marker = "python_full_version >= '3.13'", specifier = ">=7.16.6" },
-    { name = "neoteroi-mkdocs", marker = "python_full_version >= '3.13'", specifier = ">=1.1.2" },
+    { name = "neoteroi-mkdocs", marker = "python_full_version >= '3.13'", specifier = ">=1.2.0" },
     { name = "pymdown-extensions", marker = "python_full_version >= '3.13'", specifier = ">=11.0.1" },
 ]
 linting = [{ name = "ruff", specifier = ">=0.15.21" }]
@@ -2858,7 +2858,7 @@ sqlite = [{ name = "rapidfuzz", specifier = ">=3.10.0" }]
 testing = [
     { name = "networkx", specifier = ">=2.5.1" },
     { name = "psycopg2-binary", specifier = ">=2.9.12" },
-    { name = "pyarrow", specifier = ">=25.0.0" },
+    { name = "pyarrow", specifier = ">=15.0.0" },
     { name = "pyspark", specifier = ">=4.0.0" },
     { name = "pytest", specifier = ">=7.3" },
     { name = "pytest-cov", specifier = ">=5.0.0" },
@@ -2869,7 +2869,7 @@ testing = [
 testing-core = [
     { name = "networkx", specifier = ">=2.5.1" },
     { name = "psycopg2-binary", specifier = ">=2.9.12" },
-    { name = "pyarrow", specifier = ">=25.0.0" },
+    { name = "pyarrow", specifier = ">=15.0.0" },
     { name = "pytest", specifier = ">=7.3" },
     { name = "pytest-cov", specifier = ">=5.0.0" },
     { name = "pytest-xdist", specifier = ">=3.0.0" },
